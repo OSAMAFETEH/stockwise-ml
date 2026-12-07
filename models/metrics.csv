@@ -1,0 +1,4 @@
+model,MAE,RMSE,WAPE %,Forecast Accuracy %,R2
+Baseline 1: Last week,453.629,825.958,65.54,34.46,0.019
+Baseline 2: Mean of 4 weeks,363.239,663.829,52.48,47.52,0.366
+Linear Regression (log),352.549,717.064,50.936,49.064,0.26
